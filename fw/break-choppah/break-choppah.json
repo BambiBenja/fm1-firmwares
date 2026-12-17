@@ -1,0 +1,1 @@
+{ "name": "CHOPPAH", "version": "v1.4.1", "author": "Laurens Profittlich", "description": "FM-1 firmware, converted (tools/fm1)", "license": "unknown", "protocol": 7, "order": 50 }

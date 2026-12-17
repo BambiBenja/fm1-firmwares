@@ -1,0 +1,1 @@
+{ "name": "FRASIL", "version": "v3.4.1", "author": "Styves Goupil", "description": "FM-1 firmware, converted (tools/fm1)", "license": "unknown", "protocol": 7, "order": 50 }
