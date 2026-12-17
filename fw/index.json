@@ -420,6 +420,20 @@
   "family": "dinghy"
  },
  {
+  "id": "break-choppah",
+  "name": "CHOPPAH",
+  "author": "Laurens Profittlich",
+  "version": "v1.4.1",
+  "licence": "MPL-2.0",
+  "source": "https://github.com/profikid/fm1-break-choppah",
+  "commit": "fc35e78fb3f38a04407bc9224174b7c46761b667",
+  "added": "",
+  "description": "An Amen break chopper: five classic breaks cut into 16 slices on the white keys, hold one to loop it. The black keys are pads for rolls, reverse, freeze, tape stop, gate, filter and dub throws. A live",
+  "kind": "drums",
+  "installs": 1777,
+  "family": "fm1base"
+ },
+ {
   "id": "choralroot",
   "name": "ChoralRoot",
   "author": "Quixotic7",
@@ -1176,6 +1190,20 @@
   "family": "felucca"
  },
  {
+  "id": "frasil",
+  "name": "FRASIL",
+  "author": "Styves Goupil",
+  "version": "v3.4.1",
+  "licence": "MPL-2.0",
+  "source": "https://github.com/styvesgoupil/frasil",
+  "commit": "dd3cd7d11ce16b1cf345daf6b8d06a9cc7d31697",
+  "added": "",
+  "description": "An ambient drone instrument: tap a key to latch a drone, a note or a chord in your key. Three layers a voice into a big reverb with shimmer and freeze; GLINT's icy FM bells on top, by hand, arpeggio o",
+  "kind": "synth",
+  "installs": 3847,
+  "family": "fm1base"
+ },
+ {
   "id": "freitakt",
   "name": "FREITAKT",
   "author": "StripedBear",
@@ -1566,6 +1594,20 @@
   "kind": "groove",
   "installs": 1007,
   "family": "felucca"
+ },
+ {
+  "id": "kawa-tracker",
+  "name": "KAWA",
+  "author": "Omnipotard",
+  "version": "v0.9",
+  "licence": "GPL-3.0",
+  "source": "https://github.com/Guizmoh/Kawa-Tracker-Fm1",
+  "commit": "757b4bdab86816351000dd7184e5d802398707f7",
+  "added": "2026-11-07",
+  "description": "A pocket tracker for chiptune and IDM: six tracks of pulse, 4-bit wave, noise, 6-operator FM, drum kits and samples. Chain patterns into songs, chop breaks, and play 64 live effects (with K-GLITCH's D",
+  "kind": "tracker",
+  "installs": 349,
+  "family": "dinghy"
  },
  {
   "id": "kitten-rack",
